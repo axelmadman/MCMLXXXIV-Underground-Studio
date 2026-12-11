@@ -16,3 +16,6 @@ Ten local palette skins with a shared graffiti banner on the street variants; or
 
 ## v0.3 Breakbeat Engine (development)
 Import a sample, select its pad, click Use selected sample, then Detect transients. Adjust sensitivity and detect again. Click the waveform to add a cut; right-click removes the nearest internal cut. Map slices replaces all pads after confirmation. Existing pad pitch/reverse and step rolls remain available. Save projects to preserve mapped slices. Unmapped markers are temporary. Detection is an energy-rise heuristic, not tempo-aware. Run `node breakbeat.test.js` for core tests. Browser playback and listening tests are still required.
+
+## v0.3.1 Mixer
+Drag knobs vertically, scroll, use arrow keys or double-click to reset. Each channel has gain, pan, mute, solo and a post-channel peak meter. Master has pre/output meters and optional fast compressor limiting (not a true-peak brickwall limiter). Channel gain has 6 dB headroom at maximum. Mixer settings persist in projects and apply to offline export. Browser audio verification required.
