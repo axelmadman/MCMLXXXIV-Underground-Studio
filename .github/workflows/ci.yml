@@ -18,3 +18,5 @@ jobs:
       - run: node --check studio.js
       - run: node --check breakbeat-core.js
       - run: node breakbeat.test.js
+      - run: node --check mixer-ui.js
+      - run: node mixer.test.js
