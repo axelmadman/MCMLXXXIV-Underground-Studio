@@ -1,2 +1,15 @@
-# MCMLXXXIV-Underground-Studio
-Free offline music production workstation built for Jungle, Ragga Jungle, Drum &amp; Bass, Dub, Acid and Riddim. Independent sound engines, MPC-inspired sampling and original graffiti artwork.
+# MCMLXXXIV Underground Studio
+
+Offline browser workstation prototype v0.1. Open index.html in a current desktop Chrome or Edge browser. No server, account or dependencies. Click Play to enable audio. Import a sample into a selected pad; Chop divides it into 16 equal slices. Save embeds sample data in JSON (large files can consume substantial memory). WAV export renders four repetitions plus two seconds of tails. Original procedural drum and synth sounds, not circuit-accurate emulations. No third-party samples included.
+
+## Controls
+Toggle sequencer steps, right-click acid steps to change pitch, shift-click acid steps to toggle accent. Adjust track levels beside track names. Sample start/end, reverse and tuning apply per pad. Stop stops scheduling; existing audio tails decay.
+
+## Not implemented
+Native Windows executable, VST3/CLAP, full instrument banks, MIDI, recording, transient detection, independent time stretch, song arrangement, automation, slide, resampling, stem export, advanced effects. Browser audio and UI require manual testing. No claim of parity with commercial instruments.
+
+## GitHub
+Create a private repository and upload these files or initialize Git locally. No license selected; choose a license before public distribution. Keep imported copyrighted samples and personal projects out of the repository.
+
+## V0.2 Junglist Edition
+Ten local palette skins with a shared graffiti banner on the street variants; original synthesized break kit, jungle pattern starter, 1–8 bars, Alt-click step editing (pitch, velocity, rolls, sample reverse), adjustable Reese detune and sub, and sampler bit reduction. Load the break kit, select Jungle pattern, then Play. Rolls are subdivisions of a sixteenth note. No external assets or network calls. Browser audio and listening tests remain required. Native plugins, transient detection, recording and full arrangement are not implemented. The banner is concept art, not interactive controls.
