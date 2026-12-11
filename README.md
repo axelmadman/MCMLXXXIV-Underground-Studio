@@ -13,3 +13,6 @@ Create a private repository and upload these files or initialize Git locally. No
 
 ## V0.2 Junglist Edition
 Ten local palette skins with a shared graffiti banner on the street variants; original synthesized break kit, jungle pattern starter, 1–8 bars, Alt-click step editing (pitch, velocity, rolls, sample reverse), adjustable Reese detune and sub, and sampler bit reduction. Load the break kit, select Jungle pattern, then Play. Rolls are subdivisions of a sixteenth note. No external assets or network calls. Browser audio and listening tests remain required. Native plugins, transient detection, recording and full arrangement are not implemented. The banner is concept art, not interactive controls.
+
+## v0.3 Breakbeat Engine (development)
+Import a sample, select its pad, click Use selected sample, then Detect transients. Adjust sensitivity and detect again. Click the waveform to add a cut; right-click removes the nearest internal cut. Map slices replaces all pads after confirmation. Existing pad pitch/reverse and step rolls remain available. Save projects to preserve mapped slices. Unmapped markers are temporary. Detection is an energy-rise heuristic, not tempo-aware. Run `node breakbeat.test.js` for core tests. Browser playback and listening tests are still required.
